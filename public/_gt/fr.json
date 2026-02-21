@@ -1,0 +1,712 @@
+{
+  "0e61f697f790f30c": "Vue semaine",
+  "16017e54fc2aeafc": [
+    {
+      "c": "Contact",
+      "i": 1,
+      "t": "h4"
+    },
+    {
+      "c": "Des questions sur nos cours ? Contactez notre équipe d'admissions pour vous aider à choisir le bon programme.",
+      "i": 2,
+      "t": "p"
+    }
+  ],
+  "1752d1688e204666": "Les mieux notés",
+  "1b8d413e45fcf417": [
+    {
+      "c": "Tableau de bord étudiant",
+      "i": 1,
+      "t": "h1"
+    },
+    {
+      "c": "Suivez votre progression et gérez vos cours",
+      "i": 2,
+      "t": "p"
+    }
+  ],
+  "1fd31db460f4ff6c": "Découvrez les cours de langues, consultez les plannings et suivez vos progrès d’apprentissage sur LinguaAcademy.",
+  "231743da93ff7aa9": "Nom complet",
+  "2c1d1b1a9847c6b4": "Prix : du plus élevé au plus bas",
+  "2d63a6865b5893cf": [
+    {
+      "c": "Terminé",
+      "i": 1,
+      "t": "p"
+    },
+    {
+      "c": {
+        "d": {
+          "b": {
+            "many": {
+              "c": [
+                {
+                  "i": 5,
+                  "k": "_gt_n_5",
+                  "v": "n"
+                },
+                " cours"
+              ],
+              "i": 4,
+              "t": "C4"
+            },
+            "other": {
+              "c": [
+                {
+                  "i": 5,
+                  "k": "_gt_n_5",
+                  "v": "n"
+                },
+                " cours"
+              ],
+              "i": 4,
+              "t": "C4"
+            },
+            "plural": {
+              "c": [
+                {
+                  "i": 5,
+                  "k": "_gt_n_5",
+                  "v": "n"
+                },
+                " cours"
+              ],
+              "i": 4,
+              "t": "C4"
+            },
+            "singular": {
+              "c": [
+                {
+                  "i": 5,
+                  "k": "_gt_n_5",
+                  "v": "n"
+                },
+                " cours"
+              ],
+              "i": 4,
+              "t": "C4"
+            }
+          },
+          "t": "p"
+        },
+        "i": 3,
+        "t": "Plural"
+      },
+      "i": 2,
+      "t": "p"
+    }
+  ],
+  "2fcf1629d13cd0b5": "Retour au catalogue",
+  "309cd5a889124e23": "Matin (9 h - 12 h)",
+  "359eb538a2402474": {
+    "c": [
+      "Prochain cours : ",
+      {
+        "i": 2,
+        "k": "_gt_date_2",
+        "v": "d"
+      }
+    ],
+    "i": 1,
+    "t": "p"
+  },
+  "36f6e2808abe4dff": "Calendrier préféré",
+  "3a880cd1b23ba142": [
+    {
+      "c": "Catalogue de cours",
+      "i": 1,
+      "t": "h1"
+    },
+    {
+      "c": "Trouvez le cours idéal pour vos objectifs d'apprentissage des langues",
+      "i": 2,
+      "t": "p"
+    }
+  ],
+  "3a929cfe798759a1": "Cours",
+  "428f4e4a8321ae0b": {
+    "c": "Terminez un cours pour obtenir votre premier certificat.",
+    "i": 1,
+    "t": "p"
+  },
+  "4324a19208e8aabb": "Après-midi (13 h - 17 h)",
+  "4592aa11b0a7d5fc": "Soir (18 h - 21 h)",
+  "45a1048df8dd19ed": [
+    {
+      "c": "Cours en vedette",
+      "i": 1,
+      "t": "h2"
+    },
+    {
+      "c": "Commencez votre parcours linguistique avec nos programmes les plus populaires",
+      "i": 2,
+      "t": "p"
+    }
+  ],
+  "45fadeb3f2729fc2": "Temps",
+  "4971607302fbcd45": {
+    "c": "Aucun cours planifié pour le moment. Revenez bientôt.",
+    "i": 1,
+    "t": "p"
+  },
+  "4d0fc72112870d41": {
+    "c": "Trier par",
+    "i": 1,
+    "t": "h3"
+  },
+  "4e79743f11526a80": "Catalogue de cours",
+  "505ba97b28fdf9d0": [
+    {
+      "c": [
+        {
+          "c": [
+            {
+              "i": 3,
+              "k": "_gt_n_3",
+              "v": "n"
+            },
+            "+"
+          ],
+          "i": 2,
+          "t": "p"
+        },
+        {
+          "c": "Étudiants inscrits",
+          "i": 4,
+          "t": "p"
+        }
+      ],
+      "i": 1,
+      "t": "div"
+    },
+    {
+      "c": [
+        {
+          "c": {
+            "i": 7,
+            "k": "_gt_n_7",
+            "v": "n"
+          },
+          "i": 6,
+          "t": "p"
+        },
+        {
+          "c": "Langues proposées",
+          "i": 8,
+          "t": "p"
+        }
+      ],
+      "i": 5,
+      "t": "div"
+    },
+    {
+      "c": [
+        {
+          "c": {
+            "i": 11,
+            "k": "_gt_n_11",
+            "v": "n"
+          },
+          "i": 10,
+          "t": "p"
+        },
+        {
+          "c": "Cours disponibles",
+          "i": 12,
+          "t": "p"
+        }
+      ],
+      "i": 9,
+      "t": "div"
+    },
+    {
+      "c": [
+        {
+          "c": [
+            {
+              "i": 15,
+              "k": "_gt_n_15",
+              "v": "n"
+            },
+            "%"
+          ],
+          "i": 14,
+          "t": "p"
+        },
+        {
+          "c": "Taux de satisfaction",
+          "i": 16,
+          "t": "p"
+        }
+      ],
+      "i": 13,
+      "t": "div"
+    }
+  ],
+  "5926a6e542f49e5c": "Entrez votre nom complet",
+  "5f05dc5d55244690": [
+    {
+      "c": "En cours",
+      "i": 1,
+      "t": "p"
+    },
+    {
+      "c": {
+        "d": {
+          "b": {
+            "many": {
+              "c": [
+                {
+                  "i": 5,
+                  "k": "_gt_n_5",
+                  "v": "n"
+                },
+                " cours"
+              ],
+              "i": 4,
+              "t": "C4"
+            },
+            "other": {
+              "c": [
+                {
+                  "i": 5,
+                  "k": "_gt_n_5",
+                  "v": "n"
+                },
+                " cours"
+              ],
+              "i": 4,
+              "t": "C4"
+            },
+            "plural": {
+              "c": [
+                {
+                  "i": 5,
+                  "k": "_gt_n_5",
+                  "v": "n"
+                },
+                " cours"
+              ],
+              "i": 4,
+              "t": "C4"
+            },
+            "singular": {
+              "c": [
+                {
+                  "i": 5,
+                  "k": "_gt_n_5",
+                  "v": "n"
+                },
+                " cours"
+              ],
+              "i": 4,
+              "t": "C4"
+            }
+          },
+          "t": "p"
+        },
+        "i": 3,
+        "t": "Plural"
+      },
+      "i": 2,
+      "t": "p"
+    }
+  ],
+  "5f58cef623540740": {
+    "c": [
+      {
+        "d": {
+          "b": {
+            "many": {
+              "c": [
+                {
+                  "i": 4,
+                  "k": "_gt_n_4",
+                  "v": "n"
+                },
+                " leçons"
+              ],
+              "i": 3,
+              "t": "C3"
+            },
+            "other": {
+              "c": [
+                {
+                  "i": 4,
+                  "k": "_gt_n_4",
+                  "v": "n"
+                },
+                " leçons"
+              ],
+              "i": 3,
+              "t": "C3"
+            },
+            "plural": {
+              "c": [
+                {
+                  "i": 4,
+                  "k": "_gt_n_4",
+                  "v": "n"
+                },
+                " leçons"
+              ],
+              "i": 3,
+              "t": "C3"
+            },
+            "singular": {
+              "c": [
+                {
+                  "i": 4,
+                  "k": "_gt_n_4",
+                  "v": "n"
+                },
+                " leçon"
+              ],
+              "i": 3,
+              "t": "C3"
+            }
+          },
+          "t": "p"
+        },
+        "i": 2,
+        "t": "Plural"
+      },
+      " / ",
+      {
+        "i": 3,
+        "k": "_gt_n_3",
+        "v": "n"
+      }
+    ],
+    "i": 1,
+    "t": "span"
+  },
+  "694de64d90569af1": "Vue journalière",
+  "69e05fc99044d9ba": {
+    "c": "Ressources",
+    "i": 1,
+    "t": "h4"
+  },
+  "6a4bec11e56dbcb6": [
+    {
+      "c": "Maîtrisez n'importe quelle langue avec des experts",
+      "i": 1,
+      "t": "h1"
+    },
+    {
+      "c": "Rejoignez des milliers d'étudiants dans le monde entier qui apprennent l'espagnol, le français, le japonais, le mandarin et l'anglais avec nos instructeurs certifiés et notre programme éprouvé.",
+      "i": 2,
+      "t": "p"
+    }
+  ],
+  "6c743f301793908e": "Formateur",
+  "6e4a774f9190f75e": {
+    "d": {
+      "b": {
+        "advanced": {
+          "c": "Avancé",
+          "i": 2,
+          "t": "C2"
+        },
+        "beginner": {
+          "c": "Débutant",
+          "i": 2,
+          "t": "C2"
+        },
+        "intermediate": {
+          "c": "Intermédiaire",
+          "i": 2,
+          "t": "C2"
+        }
+      },
+      "t": "b"
+    },
+    "i": 1,
+    "t": "Branch"
+  },
+  "77f4bdd068cd891d": {
+    "c": "Langue",
+    "i": 1,
+    "t": "h3"
+  },
+  "7946d9854dcb41d8": "S'inscrire maintenant",
+  "7c921dc82b780627": [
+    {
+      "c": "Planning hebdomadaire",
+      "i": 1,
+      "t": "h1"
+    },
+    {
+      "c": "Parcourez les cours disponibles tout au long de la semaine",
+      "i": 2,
+      "t": "p"
+    }
+  ],
+  "7d393723642f17dc": "Durée la plus courte",
+  "811fb4c3eb8d07e9": "Voir tous les cours",
+  "8724e084ad500576": {
+    "c": "Liens rapides",
+    "i": 1,
+    "t": "h4"
+  },
+  "8806e30f4b7fd568": {
+    "c": [
+      {
+        "i": 2,
+        "k": "_gt_n_2",
+        "v": "n"
+      },
+      "% terminé"
+    ],
+    "i": 1,
+    "t": "p"
+  },
+  "8890a0a12749ce5a": {
+    "c": [
+      "Ceci est un exemple d'application créée avec ",
+      {
+        "c": "General Translation",
+        "i": 2,
+        "t": "a"
+      },
+      " pour illustrer l'internationalisation. Il ne s'agit pas d'une véritable école de langues ou d'un service réel."
+    ],
+    "i": 1,
+    "t": "p"
+  },
+  "8febb1887d2b8572": {
+    "c": "Niveau",
+    "i": 1,
+    "t": "h3"
+  },
+  "95eda133374ba686": {
+    "d": {
+      "b": {
+        "many": {
+          "c": [
+            {
+              "i": 3,
+              "k": "_gt_n_3",
+              "v": "n"
+            },
+            " cours trouvés"
+          ],
+          "i": 2,
+          "t": "C2"
+        },
+        "other": {
+          "c": [
+            {
+              "i": 3,
+              "k": "_gt_n_3",
+              "v": "n"
+            },
+            " cours trouvés"
+          ],
+          "i": 2,
+          "t": "C2"
+        },
+        "plural": {
+          "c": [
+            {
+              "i": 3,
+              "k": "_gt_n_3",
+              "v": "n"
+            },
+            " cours trouvés"
+          ],
+          "i": 2,
+          "t": "C2"
+        },
+        "singular": {
+          "c": [
+            {
+              "i": 3,
+              "k": "_gt_n_3",
+              "v": "n"
+            },
+            " cours trouvé"
+          ],
+          "i": 2,
+          "t": "C2"
+        }
+      },
+      "t": "p"
+    },
+    "i": 1,
+    "t": "Plural"
+  },
+  "9e5c4c7e90b85372": "Emploi du temps",
+  "a2a12b52d7cc20dd": [
+    {
+      "c": "Cours introuvable",
+      "i": 1,
+      "t": "h1"
+    },
+    {
+      "c": "Le cours que vous recherchez n'existe pas.",
+      "i": 2,
+      "t": "p"
+    }
+  ],
+  "a75c5d6635bacdaf": [
+    {
+      "c": "Heures d'étude",
+      "i": 1,
+      "t": "p"
+    },
+    {
+      "c": {
+        "i": 3,
+        "k": "_gt_n_3",
+        "v": "n"
+      },
+      "i": 2,
+      "t": "p"
+    }
+  ],
+  "b0120d114c60ed1f": {
+    "c": "Certificats",
+    "i": 1,
+    "t": "h2"
+  },
+  "b02c4aa716524e41": "Prix : du plus bas au plus élevé",
+  "b1bb65eac3c04d6c": "LinguaAcademy",
+  "b5cf8daf597293a6": {
+    "c": [
+      "Il s'agit d'une application de démonstration construite avec ",
+      {
+        "c": "General Translation",
+        "i": 2,
+        "t": "a"
+      },
+      " pour présenter les capacités d'internationalisation. Pas un vrai service."
+    ],
+    "i": 1,
+    "t": "p"
+  },
+  "bd32f8b1b6c0df2d": "Parcourir les cours",
+  "c0a4b7b5d0ae329c": "Adresse e-mail",
+  "c4e7514ee1b2d3a2": "Tableau de bord étudiant",
+  "c84af77ebd768014": "Avis",
+  "c95e06a99a84f94c": [
+    {
+      "c": "LinguaAcademy",
+      "i": 1,
+      "t": "h3"
+    },
+    {
+      "c": "Votre passerelle vers la maîtrise de nouvelles langues avec des instructeurs experts et des méthodes éprouvées.",
+      "i": 2,
+      "t": "p"
+    }
+  ],
+  "cf6d7be3e3bdeba6": {
+    "c": "Horaires de cours disponibles",
+    "i": 1,
+    "t": "h2"
+  },
+  "d15d4ce9981708e9": "Annuler",
+  "d3175cc145b48c85": "Emploi du temps",
+  "d6c8e7b331d3bc1b": [
+    {
+      "c": "Ce que disent nos étudiants",
+      "i": 1,
+      "t": "h2"
+    },
+    {
+      "c": "Découvrez les témoignages d'apprenants qui ont transformé leurs compétences linguistiques",
+      "i": 2,
+      "t": "p"
+    }
+  ],
+  "d7348524f2685abf": "Voir les détails du cours",
+  "de570e1f3e263abf": "Programme",
+  "df2d7b741e698457": {
+    "c": "Avis des étudiants",
+    "i": 1,
+    "t": "h2"
+  },
+  "e0100a4a81c4aeee": "Confirmer l'inscription",
+  "ecd054c4eb3f7b2b": {
+    "c": "Mes cours",
+    "i": 1,
+    "t": "h2"
+  },
+  "f0eac3e2a006aaa8": "Cadre linguistique CECRL",
+  "f2f63f3487b707ff": [
+    {
+      "c": "Série d'apprentissage",
+      "i": 1,
+      "t": "p"
+    },
+    {
+      "c": {
+        "d": {
+          "b": {
+            "many": {
+              "c": [
+                {
+                  "i": 5,
+                  "k": "_gt_n_5",
+                  "v": "n"
+                },
+                " jours"
+              ],
+              "i": 4,
+              "t": "C4"
+            },
+            "other": {
+              "c": [
+                {
+                  "i": 5,
+                  "k": "_gt_n_5",
+                  "v": "n"
+                },
+                " jours"
+              ],
+              "i": 4,
+              "t": "C4"
+            },
+            "plural": {
+              "c": [
+                {
+                  "i": 5,
+                  "k": "_gt_n_5",
+                  "v": "n"
+                },
+                " jours"
+              ],
+              "i": 4,
+              "t": "C4"
+            },
+            "singular": {
+              "c": [
+                {
+                  "i": 5,
+                  "k": "_gt_n_5",
+                  "v": "n"
+                },
+                " jour"
+              ],
+              "i": 4,
+              "t": "C4"
+            }
+          },
+          "t": "p"
+        },
+        "i": 3,
+        "t": "Plural"
+      },
+      "i": 2,
+      "t": "p"
+    }
+  ],
+  "f4364c5cb760a1f0": "LinguaAcademy | Traduction générale",
+  "f9ddaeacc9c7163f": "Entrez votre adresse e-mail",
+  "fda8d4eb22f32a30": {
+    "c": "Programme semaine par semaine",
+    "i": 1,
+    "t": "h2"
+  }
+}
